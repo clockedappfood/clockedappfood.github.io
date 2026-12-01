@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clocked: the food scanner that shows its work</title>
+<meta name="description" content="Scan any food. Get a 0–100 score, every ingredient explained with sources, and the label tricks called out. 3 days free on iPhone.">
+<link rel="canonical" href="https://clockedappfood.github.io/">
+
+<meta name="apple-itunes-app" content="app-id=6837981690, app-argument=https://clockedappfood.github.io/">
+<meta name="theme-color" content="#0B0B0C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Clocked">
+<meta property="og:title" content="Clocked: the food scanner that shows its work">
+<meta property="og:description" content="Scan any food. Get a 0–100 score, every ingredient explained with sources, and the label tricks called out. 3 days free on iPhone.">
+<meta property="og:url" content="https://clockedappfood.github.io/">
+<meta property="og:image" content="https://clockedappfood.github.io/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>
+  document.documentElement.classList.add('js');
+  try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.dataset.motion = 'full'; } catch (e) {}
+  addEventListener('load', function () { if (!window.ClockedMotion) document.documentElement.dataset.motion = 'reduced'; });
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Clocked","url":"https://clockedappfood.github.io/","logo":"https://clockedappfood.github.io/assets/img/icon-512.png"},{"@type":"MobileApplication","name":"Clocked Slop","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"Scan any food. Get a 0–100 score, every ingredient explained with sources, and the label tricks called out. 3 days free on iPhone.","url":"https://clockedappfood.github.io/","downloadUrl":"https://apps.apple.com/app/id6837981690","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free download. Clocked Pro: $39.99/year with a 3-day free trial, or $6.99/week."}}]}</script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/home.js" defer></script>
+</head>
+
+<body class="page-home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="wordmark" href="./" aria-label="Clocked, home">cl<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 7V4.5a2 2 0 0 1 2-2H7"/><path d="M13 2.5h2.5a2 2 0 0 1 2 2V7"/><path d="M17.5 13v2.5a2 2 0 0 1-2 2H13"/><path d="M7 17.5H4.5a2 2 0 0 1-2-2V13"/><circle cx="10" cy="10" r="3"/></svg>cked</a>
+    <nav class="nav-links" aria-label="Main">
+      <a class="nl" href="how-we-score/">How we score</a>
+      <a class="nl" href="support/">Support</a>
+      <a class="btn sm" href="https://apps.apple.com/app/id6837981690">Get the app</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero-m wrap" aria-labelledby="hero-h-m">
+  <p class="eyebrow">Food scanner for iPhone</p>
+  <h1 class="hero-h" id="hero-h-m">Clock what’s in your food.</h1>
+  <p class="sub">Point your phone at any label. About two seconds later: a score from 0 to 100, every ingredient explained with sources, and every trick called out.</p>
+  <div class="cta"><a class="btn" href="https://apps.apple.com/app/id6837981690">Download on the App Store</a></div>
+  <p class="price">3 days free, then $39.99/year. Or $6.99/week.</p>
+</section>
+
+<section class="clock" id="clock" aria-label="How a scan works">
+  <div class="stage" id="stage">
+    <div class="stage-in wrap">
+      <div class="copy">
+        <div class="hero-copy" id="heroCopy">
+          <p class="eyebrow">Food scanner for iPhone</p>
+          <h1 class="hero-h">Clock what’s in your food.</h1>
+          <p class="sub">Point your phone at any label. About two seconds later: a score from 0 to 100, every ingredient explained with sources, and every trick called out.</p>
+          <div class="cta">
+            <a class="btn" href="https://apps.apple.com/app/id6837981690">Download on the App Store</a>
+            <div class="qr">
+              <img src="assets/img/qr-app-store.svg" alt="QR code that opens Clocked Slop on the App Store" width="76" height="76">
+              <span>On a computer? Point your iPhone camera here.</span>
+            </div>
+          </div>
+          <p class="price">3 days free, then $39.99/year. Or $6.99/week.</p>
+        </div>
+
+        <div class="steps" id="steps" data-step="0">
+          <ol class="rail" aria-hidden="true"><li><b>01</b>Point</li><li><b>02</b>Read</li><li><b>03</b>Clocked</li></ol>
+          <div class="rail-line" aria-hidden="true"><i id="railFill"></i></div>
+          <div class="step-stack">
+            <div class="step"><span class="n">01</span><h2>Point.</h2><p>Aim at the ingredient list. The brackets find it and lock on.</p></div>
+            <div class="step"><span class="n">02</span><h2>Read.</h2><p>Every ingredient is checked against a sourced database, and the tricks get caught.</p></div>
+            <div class="step"><span class="n">03</span><h2>Clocked.</h2><p>A score from published rules. The AI read the label; it didn’t pick the number.</p></div>
+          </div>
+          <div class="detail">
+            <ul class="finds" id="finds" aria-label="What the scan caught">
+              <li data-g="sugar"><i style="--c: var(--sketchy)"></i><div><b>Sugar <span id="sugarCount">×3</span></b><span class="d">Sugar, corn syrup and dextrose: three sweeteners, listed separately.</span></div></li>
+              <li data-g="fruit"><i style="--c: var(--mid)"></i><div><b>“Made with real fruit”</b><span class="d">The fruit is 2% strawberry purée concentrate.</span></div></li>
+              <li data-g="flavor"><i style="--c: var(--mid)"></i><div><b>Natural flavors</b><span class="d">One name that can stand for many ingredients.</span></div></li>
+              <li data-g="dye"><i style="--c: var(--clocked)"></i><div><b>Red 40</b><span class="d">A synthetic dye.</span></div></li>
+            </ul>
+            <div class="result" id="result" role="group" aria-label="Score">
+              <p class="sr">Example score: 14 out of 100. Band: Clocked, 0 to 19.</p>
+              <div class="res-top" aria-hidden="true">
+                <div class="ring">
+                  <svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"></circle><circle class="arc" id="ringArc" cx="50" cy="50" r="44" style="stroke-dashoffset: 237.76"></circle></svg>
+                  <span class="odo">
+                    <span class="col"><span class="strip" id="odoT" style="--d: 1"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span>
+                    <span class="col"><span class="strip" id="odoO" style="--d: 4"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></span></span>
+                  </span>
+                </div>
+                <div class="verdict">
+                  <span class="band"><i></i>Clocked · 0–19</span>
+                  <p class="pname">Strawberry Fruit &amp; Oat Bars</p>
+                  <p class="pmeta">14/100 · Example product</p>
+                </div>
+              </div>
+              <ul class="pillars">
+                <li style="--v: .10; --c: var(--clocked); --k: 0"><span>Nutrition (Nutri-Score E)</span><em>45%</em><b>10</b><span class="bar"><span></span></span></li>
+                <li style="--v: .15; --c: var(--clocked); --k: 1"><span>Additives &amp; ingredients</span><em>40%</em><b>15</b><span class="bar"><span></span></span></li>
+                <li style="--v: .20; --c: var(--sketchy); --k: 2"><span>Processing (NOVA 4)</span><em>15%</em><b>20</b><span class="bar"><span></span></span></li>
+              </ul>
+              <p class="math-line">10 × 0.45 + 15 × 0.40 + 20 × 0.15 = 13.5, rounded to 14. Example values.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="viewfinder">
+        <div class="card" id="card">
+          <div class="jolt" id="jolt">
+            <div class="lab-top">
+              <div>
+                <p class="lab-kicker">Example product</p>
+                <p class="lab-name">Strawberry Fruit &amp; Oat Bars</p>
+                <p class="lab-net">6 bars · Net wt 8.0 oz (228 g)</p>
+              </div>
+              <div class="barcode" aria-hidden="true"></div>
+            </div>
+            <p class="claim">Made with real fruit</p>
+            <div class="nf" role="group" aria-label="Nutrition facts">
+              <p class="nf-h">Nutrition Facts</p>
+              <p class="nf-serv"><span>Serving size</span><span>1 bar (38g)</span></p>
+              <p class="nf-cal"><span>Calories</span><span>150</span></p>
+              <p class="nf-row"><span><b>Total Fat</b> 4g</span><b>5%</b></p>
+              <p class="nf-row opt"><span><b>Sodium</b> 105mg</span><b>5%</b></p>
+              <p class="nf-row"><span><b>Total Carbohydrate</b> 27g</span><b>10%</b></p>
+              <p class="nf-row ind"><span>Total Sugars 13g</span><span></span></p>
+              <p class="nf-row ind2"><span>Includes 11g Added Sugars</span><b>22%</b></p>
+              <p class="nf-row opt last"><span><b>Protein</b> 2g</span><span></span></p>
+            </div>
+            <p class="ing" id="ing"><b>Ingredients:</b> whole grain oats, <span class="tok" data-g="sugar">sugar</span>, enriched flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), <span class="tok" data-g="sugar">corn syrup</span>, soybean oil, <span class="tok" data-g="sugar">dextrose</span>, <span class="tok" data-g="fruit">strawberry purée concentrate (2%)</span>, glycerin, <span class="tok" data-g="flavor">natural flavors</span>, maltodextrin, salt, citric acid, <span class="tok" data-g="dye">red 40</span>, soy lecithin.<i class="scan" id="scan" aria-hidden="true"></i></p>
+            <div class="stamp" id="stamp" aria-hidden="true">CLOCKED.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="corners" id="corners" aria-hidden="true">
+      <div class="corner tl"><div class="lock"><div class="breath"><svg viewBox="0 0 34 34"><path d="M2.5 26V10a7.5 7.5 0 0 1 7.5-7.5h16"/></svg></div></div></div>
+      <div class="corner tr"><div class="lock"><div class="breath"><svg viewBox="0 0 34 34"><path d="M2.5 26V10a7.5 7.5 0 0 1 7.5-7.5h16"/></svg></div></div></div>
+      <div class="corner br"><div class="lock"><div class="breath"><svg viewBox="0 0 34 34"><path d="M2.5 26V10a7.5 7.5 0 0 1 7.5-7.5h16"/></svg></div></div></div>
+      <div class="corner bl"><div class="lock"><div class="breath"><svg viewBox="0 0 34 34"><path d="M2.5 26V10a7.5 7.5 0 0 1 7.5-7.5h16"/></svg></div></div></div>
+      <span class="lock-tag" id="lockTag">Locked · Ingredients</span>
+    </div>
+  </div>
+</section>
+
+<section class="chap paper dis" id="disguise" aria-labelledby="dis-h">
+  <div class="dis-stage">
+    <div class="wrap dis-in">
+      <div class="dis-head">
+        <p class="eyebrow">The Disguise Detector</p>
+        <h2 class="display" id="dis-h">What they call it vs what it is.</h2>
+        <p class="lede">Labels are written to sell. Clocked reads them for you and names the tricks. They’re legal, and still worth knowing.</p>
+        <ol class="dis-rail" aria-hidden="true"><li>01 Other names</li><li>02 Split sugars</li><li>03 Real fruit</li><li>04 Natural flavors</li></ol>
+        <div class="dis-line" aria-hidden="true"><i id="disFill"></i></div>
+      </div>
+
+      <div class="dis-panels" id="disPanels">
+        <article class="dpanel" data-play="merge">
+          <p class="dp-k">01 / 04 · Sugar under other names</p>
+          <h3 class="dp-h">Sugar, three ways.</h3>
+          <div class="ledger">
+            <div>
+              <p class="lh">What they call it</p>
+              <div class="chips"><span class="lchip hl">Sugar</span><span class="lchip hl">Corn syrup</span><span class="lchip hl">Dextrose</span></div>
+            </div>
+            <div>
+              <p class="lh">What it is</p>
+              <p class="what">Added sugar, under three names.</p>
+              <span class="merged" data-target><i></i>Sugar ×3</span>
+            </div>
+          </div>
+          <p class="dnote">Clocked knows sugar by its other names, so every one of them counts.</p>
+        </article>
+
+        <article class="dpanel" data-play="split">
+          <p class="dp-k">02 / 04 · Split sugars</p>
+          <h3 class="dp-h">Split so none comes first.</h3>
+          <div class="ledger">
+            <div>
+              <p class="lh">What they call it</p>
+              <ol class="order">
+                <li>Whole grain oats</li><li class="s">Sugar</li><li>Enriched flour</li><li class="s">Corn syrup</li><li>Soybean oil</li><li class="s">Dextrose</li>
+              </ol>
+            </div>
+            <div>
+              <p class="lh">What it is</p>
+              <div class="together" data-target>
+                <p class="t-k">Sweeteners, together</p>
+                <p class="t-row">Sugar</p><p class="t-row">Corn syrup</p><p class="t-row">Dextrose</p>
+              </div>
+            </div>
+          </div>
+          <p class="dnote">Ingredients are listed by weight. Split three ways, each sweetener ranks lower than all three would together.</p>
+        </article>
+
+        <article class="dpanel" data-play="grid">
+          <p class="dp-k">03 / 04 · “Made with real fruit”</p>
+          <h3 class="dp-h">Real fruit. How much?</h3>
+          <div class="ledger">
+            <div>
+              <p class="lh">What they call it</p>
+              <div class="chips"><span class="lchip">Made with real fruit</span><span class="lchip hl" style="--mk: var(--mid)">Strawberry purée concentrate (2%)</span></div>
+            </div>
+            <div>
+              <p class="lh">What it is</p>
+              <div class="grid100" aria-hidden="true" id="grid100"></div>
+              <p class="pct"><b>2%</b><span>of the bar, as purée concentrate.</span></p>
+            </div>
+          </div>
+          <p class="dnote">The claim is allowed. When the label states a percentage, Clocked puts it next to the claim.</p>
+        </article>
+
+        <article class="dpanel" data-play="list">
+          <p class="dp-k">04 / 04 · Umbrella terms</p>
+          <h3 class="dp-h">“Natural flavors.”</h3>
+          <div class="ledger">
+            <div>
+              <p class="lh">What they call it</p>
+              <div class="chips"><span class="lchip hl" style="--mk: var(--mid)">Natural flavors</span></div>
+            </div>
+            <div>
+              <p class="lh">What it is</p>
+              <p class="what">One name that can come from any of these:</p>
+              <ul class="srcs" style="margin-top: 12px">
+                <li style="--k: 0">Spices</li><li style="--k: 1">Fruit</li><li style="--k: 2">Vegetables</li><li style="--k: 3">Herbs</li><li style="--k: 4">Edible yeast</li><li style="--k: 5">Bark, buds, roots, leaves</li><li style="--k: 6">Meat</li><li style="--k: 7">Seafood</li><li style="--k: 8">Poultry</li><li style="--k: 9">Eggs</li><li style="--k: 10">Dairy</li>
+              </ul>
+            </div>
+          </div>
+          <p class="dnote">That’s the FDA definition of a natural flavor (<a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-B/section-101.22">21 CFR 101.22(a)(3)</a>). The label doesn’t have to say which.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chap ink math reveal-x" aria-labelledby="math-h">
+  <div class="wrap">
+    <div class="chap-head">
+      <p class="eyebrow">How we score</p>
+      <h2 class="display" id="math-h">No vibes. Just math.</h2>
+      <p class="lede">Three pillars, fixed weights, published rules. Same input, same score, every time.</p>
+    </div>
+    <div class="weights" aria-label="Score weights">
+      <div class="wbar" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="wcols">
+        <div class="wcol" style="--w: 45%"><b>45%</b><h3>Nutrition</h3><p>The 2023 Nutri-Score, mapped to 0–100: grade A scores 80–100, grade E scores 0–19.</p></div>
+        <div class="wcol" style="--w: 40%"><b>40%</b><h3>Additives &amp; ingredients</h3><p>Starts at 100. Reviewed concerns take 30, 12 or 4 points. Dyes, sweeteners and sugar first take more.</p></div>
+        <div class="wcol" style="--w: 15%"><b>15%</b><h3>Processing</h3><p>NOVA group 1 scores 100; group 4 scores 20.</p></div>
+      </div>
+    </div>
+    <ol class="bands" aria-label="Score bands">
+      <li style="--c: var(--clean); --k: 0"><i></i><b>Clean</b><span class="rng">80–100</span></li>
+      <li style="--c: var(--decent); --k: 1"><i></i><b>Decent</b><span class="rng">60–79</span></li>
+      <li style="--c: var(--mid); --k: 2"><i></i><b>Mid</b><span class="rng">40–59</span></li>
+      <li style="--c: var(--sketchy); --k: 3"><i></i><b>Sketchy</b><span class="rng">20–39</span></li>
+      <li style="--c: var(--clocked); --k: 4"><i></i><b>Clocked</b><span class="rng">0–19</span></li>
+    </ol>
+    <div class="math-foot">
+      <p>AI reads the label. It never sets the score. Any reviewed high-concern ingredient caps the score at 49, and every result shows how confident we are.</p>
+      <a class="tlink" href="how-we-score/">Read exactly how we score</a>
+    </div>
+  </div>
+</section>
+
+<section class="chap paper ingx" aria-labelledby="ingx-h">
+  <div class="wrap ingx-in">
+    <div class="chap-head">
+      <p class="eyebrow">Every ingredient, explained</p>
+      <h2 class="display" id="ingx-h">Every claim has a source.</h2>
+      <p class="lede">Tap any ingredient to see what it is, why it’s there and what the evidence says. Each claim carries its source and a grade for how strong the evidence is.</p>
+    </div>
+    <article class="icard" aria-label="Example ingredient entry">
+      <span class="example-tag">Example entry</span>
+      <p class="icard-k">Ingredient</p>
+      <h3>Maltodextrin</h3>
+      <p class="aka">Made from corn, potato or rice starch</p>
+      <dl>
+        <div><dt>What it is</dt><dd>A non-sweet carbohydrate, made by partly breaking down starch. Sold as a white powder or syrup.</dd></div>
+        <div><dt>Why it’s there</dt><dd>Adds body and bulk, and helps powders and flavors spread evenly.</dd></div>
+        <div><dt>Regulatory status</dt><dd>Affirmed by the FDA as generally recognized as safe, with no limit beyond good manufacturing practice.</dd></div>
+      </dl>
+      <div class="grades"><span class="g-k">Evidence grades in the app:</span><span class="grade">Strong</span><span class="grade">Moderate</span><span class="grade">Limited</span><span class="grade">Contested</span></div>
+      <a class="src-chip" href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-184/subpart-B/section-184.1444">Source: 21 CFR 184.1444, US FDA</a>
+    </article>
+  </div>
+</section>
+
+<section class="chap ink swaps" id="swaps" aria-labelledby="swaps-h">
+  <div class="wrap">
+    <div class="chap-head">
+      <p class="eyebrow">Better swaps</p>
+      <h2 class="display" id="swaps-h">Same aisle. Better score.</h2>
+      <p class="lede">Every scan suggests better options from the same category, ranked by score and by what fits your household.</p>
+    </div>
+    <div class="swap-row">
+      <article class="result counted" aria-label="Scanned product, example">
+        <p class="res-k">You scanned</p>
+        <div class="res-top">
+          <div class="ring" style="--rc: var(--red)" aria-hidden="true">
+            <svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"></circle><circle class="arc" cx="50" cy="50" r="44" style="stroke-dashoffset: 237.76"></circle></svg>
+            <span class="odo">14</span>
+          </div>
+          <div class="verdict">
+            <span class="band"><i></i>Clocked · 0–19</span>
+            <p class="pname">Strawberry Fruit &amp; Oat Bars</p>
+            <p class="pmeta">14/100 · Example product</p>
+          </div>
+        </div>
+        <ul class="reasons">
+          <li style="--c: var(--sketchy)">Three sweeteners, listed separately</li>
+          <li style="--c: var(--clocked)">Red 40, a synthetic dye</li>
+          <li style="--c: var(--clocked)">Ultra-processed (NOVA 4)</li>
+        </ul>
+      </article>
+      <svg class="swap-arrow" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 22h26M24 12l10 10-10 10"/></svg>
+      <article class="result swap-alt" id="swapAlt" aria-label="Better swap, example" style="--rc: var(--decent); --bc: var(--decent)">
+        <p class="res-k">Better swap</p>
+        <div class="res-top">
+          <div class="ring" aria-hidden="true">
+            <svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="44"></circle><circle class="arc" id="swapArc" cx="50" cy="50" r="44" style="stroke-dashoffset: 60.82"></circle></svg>
+            <span class="odo">
+              <span class="col"><span class="strip" id="swapT" style="--d: 7"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span>
+              <span class="col"><span class="strip" id="swapO" style="--d: 8"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></span></span>
+            </span>
+          </div>
+          <div class="verdict">
+            <span class="band"><i></i>Decent · 60–79</span>
+            <p class="pname">Oat &amp; Date Bars</p>
+            <p class="pmeta">78/100 · Example product</p>
+          </div>
+        </div>
+        <ul class="reasons">
+          <li style="--c: var(--decent)">Sweetened with dates only</li>
+          <li style="--c: var(--decent)">No synthetic dyes</li>
+          <li style="--c: var(--mid)">Processed (NOVA 3)</li>
+        </ul>
+      </article>
+    </div>
+    <p class="fine" style="margin-top: 20px">Example products, not real brands.</p>
+  </div>
+</section>
+
+<section class="chap paper household" aria-labelledby="hh-h">
+  <div class="wrap">
+    <div class="chap-head">
+      <p class="eyebrow">For your household</p>
+      <h2 class="display" id="hh-h">Built around the people you feed.</h2>
+    </div>
+    <ul class="hh">
+      <li><h3>Family profiles</h3><p>Add allergies, diets and things to avoid for each person. Every scan checks them and flags what isn’t for whom. Always check the physical label too.</p></li>
+      <li><h3>Recall alerts</h3><p>We check FDA food recalls daily against the foods you’ve scanned, and tell you if one matches.</p></li>
+      <li><h3>Pantry Scan</h3><p>Photograph a shelf and get a Pantry Score, with the easiest swaps first.</p></li>
+      <li><h3>Ask</h3><p>Ask anything about a product. Answers come from its data and our ingredient database, with sources.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="chap ink pricing" id="pricing" aria-labelledby="price-h">
+  <div class="wrap">
+    <div class="chap-head">
+      <p class="eyebrow">Pricing</p>
+      <h2 class="display" id="price-h">3 days free. Then $39.99 a year.</h2>
+      <p class="lede">One subscription, Clocked Pro, unlocks unlimited scans and every feature. Pick yearly or weekly.</p>
+    </div>
+    <div class="plans">
+      <article class="plan best" aria-label="Yearly plan">
+        <svg class="pc tl" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 20V9a7 7 0 0 1 7-7h11"/></svg>
+        <svg class="pc tr" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 20V9a7 7 0 0 1 7-7h11"/></svg>
+        <svg class="pc bl" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 20V9a7 7 0 0 1 7-7h11"/></svg>
+        <svg class="pc br" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 20V9a7 7 0 0 1 7-7h11"/></svg>
+        <p class="pl-k">Yearly <span class="pl-tag">3 days free</span></p>
+        <p class="pl-price"><b>$39.99</b>/year</p>
+        <p class="pl-sub">Free for 3 days, then billed once a year. About $0.77 a week.</p>
+        <ul class="pl-list"><li>Unlimited scans and full breakdowns</li><li>Disguise Detector and better swaps</li><li>Family profiles, recall alerts, Pantry Scan and Ask</li></ul>
+      </article>
+      <article class="plan" aria-label="Weekly plan">
+        <p class="pl-k">Weekly</p>
+        <p class="pl-price"><b>$6.99</b>/week</p>
+        <p class="pl-sub">Billed every week. No free trial.</p>
+        <ul class="pl-list"><li>Everything in Clocked Pro</li><li>Cancel any time</li></ul>
+      </article>
+    </div>
+    <p class="renew">Payment is charged to your Apple ID when you confirm the purchase. Subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period. Manage or cancel any time in Settings, then your name, then Subscriptions. Prices are in US dollars and can differ by country; the App Store shows your final price.</p>
+    <div class="cta"><a class="btn" href="https://apps.apple.com/app/id6837981690">Download on the App Store</a></div>
+  </div>
+</section>
+
+<section class="chap paper" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="chap-head">
+      <p class="eyebrow">Questions</p>
+      <h2 class="display" id="faq-h">Good questions.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Is Clocked medical advice?</summary><div class="ans"><p>No. Clocked is for education. It explains what’s on a label and what the evidence says, but it doesn’t diagnose or treat anything. For allergies, always check the physical label.</p></div></details>
+      <details><summary>Where does the product data come from?</summary><div class="ans"><p>From <a href="https://world.openfoodfacts.org">Open Food Facts</a> (an open database built by contributors, ODbL) and <a href="https://fdc.nal.usda.gov">USDA FoodData Central</a>. Recall checks use FDA data from <a href="https://open.fda.gov">openFDA</a>. If a product isn’t on file, you can photograph its label.</p></div></details>
+      <details><summary>What does the AI do?</summary><div class="ans"><p>Google’s Gemini reads label photos, recognizes foods from photos, and answers questions in Ask. It never sets a score: scores come from fixed rules anyone can read on <a href="how-we-score/">How we score</a>.</p></div></details>
+      <details><summary>What happens to my photos?</summary><div class="ans"><p>They’re sent to Google’s Gemini to read the label, then discarded. We don’t store them. Details are in the <a href="privacy/">privacy policy</a>.</p></div></details>
+      <details><summary>Where can I get it?</summary><div class="ans"><p>On iPhone, from the App Store: search for “Clocked Slop”. It isn’t on Android yet, and it isn’t offered in the European Economic Area, the United Kingdom and Switzerland for now.</p></div></details>
+      <details><summary>How do I cancel?</summary><div class="ans"><p>On your iPhone, open Settings, tap your name, then Subscriptions, then Clocked. Cancel at least 24 hours before the period ends to avoid the next charge. Deleting the app doesn’t cancel a subscription.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="chap ink closer" id="closer" aria-labelledby="closer-h">
+  <div class="wrap closer-in">
+    <div>
+      <span class="big-stamp" aria-hidden="true">CLOCKED.</span>
+      <h2 class="display" id="closer-h">Your turn.</h2>
+      <div class="cta">
+        <a class="btn" href="https://apps.apple.com/app/id6837981690">Download on the App Store</a>
+        <div class="qr">
+          <img src="assets/img/qr-app-store.svg" alt="QR code that opens Clocked Slop on the App Store" width="76" height="76" loading="lazy">
+          <span>On a computer? Point your iPhone camera here.</span>
+        </div>
+      </div>
+      <p class="price">3 days free, then $39.99/year. Or $6.99/week.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a class="wordmark" href="./" aria-label="Clocked, home">cl<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 7V4.5a2 2 0 0 1 2-2H7"/><path d="M13 2.5h2.5a2 2 0 0 1 2 2V7"/><path d="M17.5 13v2.5a2 2 0 0 1-2 2H13"/><path d="M7 17.5H4.5a2 2 0 0 1-2-2V13"/><circle cx="10" cy="10" r="3"/></svg>cked</a>
+      <p>Clock what’s in your food.</p>
+      <a class="foot-store" href="https://apps.apple.com/app/id6837981690">Clocked Slop on the App Store</a>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="how-we-score/">How we score</a>
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy</a>
+      <a href="terms/">Terms</a>
+    </nav>
+    <div class="foot-notes">
+      <p>Product data from <a href="https://world.openfoodfacts.org">Open Food Facts</a> contributors (ODbL) and <a href="https://fdc.nal.usda.gov">USDA FoodData Central</a>. Recall data from <a href="https://open.fda.gov">openFDA</a>.</p>
+      <p>Clocked is for education, not medical advice. Always check the physical label for allergens.</p>
+      <p>Apple and App Store are trademarks of Apple Inc. © 2026 Clocked.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

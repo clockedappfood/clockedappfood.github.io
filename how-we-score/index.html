@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How we score · Clocked</title>
+<meta name="description" content="The full Clocked scoring method: Nutri-Score 2023 for nutrition (45%), reviewed ingredients and additives (40%), NOVA processing (15%), bands, caps and confidence.">
+<link rel="canonical" href="https://clockedappfood.github.io/how-we-score/">
+
+<meta name="apple-itunes-app" content="app-id=6837981690, app-argument=https://clockedappfood.github.io/how-we-score/">
+<meta name="theme-color" content="#0B0B0C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Clocked">
+<meta property="og:title" content="How we score · Clocked">
+<meta property="og:description" content="The full Clocked scoring method: Nutri-Score 2023 for nutrition (45%), reviewed ingredients and additives (40%), NOVA processing (15%), bands, caps and confidence.">
+<meta property="og:url" content="https://clockedappfood.github.io/how-we-score/">
+<meta property="og:image" content="https://clockedappfood.github.io/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>
+  document.documentElement.classList.add('js');
+  try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.dataset.motion = 'full'; } catch (e) {}
+  addEventListener('load', function () { if (!window.ClockedMotion) document.documentElement.dataset.motion = 'reduced'; });
+</script>
+
+<script src="../assets/js/site.js" defer></script>
+
+</head>
+
+<body class="page-paper">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="wordmark" href="../" aria-label="Clocked, home">cl<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 7V4.5a2 2 0 0 1 2-2H7"/><path d="M13 2.5h2.5a2 2 0 0 1 2 2V7"/><path d="M17.5 13v2.5a2 2 0 0 1-2 2H13"/><path d="M7 17.5H4.5a2 2 0 0 1-2-2V13"/><circle cx="10" cy="10" r="3"/></svg>cked</a>
+    <nav class="nav-links" aria-label="Main">
+      <a class="nl" href="../how-we-score/" aria-current="page">How we score</a>
+      <a class="nl" href="../support/">Support</a>
+      <a class="btn sm" href="https://apps.apple.com/app/id6837981690">Get the app</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="doc wrap">
+  <header class="doc-head">
+    <p class="eyebrow">Scoring engine v1.0.0</p>
+    <h1 class="doc-title">How we score</h1>
+    <p class="doc-lede">Same input, same score, every time. Here is every rule, with the same numbers the app uses.</p>
+  </header>
+
+  <div class="doc-in">
+    <nav class="toc" aria-label="On this page">
+      <p>On this page</p>
+      <ol>
+        <li><a href="#rule">The rule</a></li>
+        <li><a href="#formula">The score</a></li>
+        <li><a href="#nutrition">Nutrition</a></li>
+        <li><a href="#additives">Additives &amp; ingredients</a></li>
+        <li><a href="#processing">Processing</a></li>
+        <li><a href="#bands">Bands and the verdict</a></li>
+        <li><a href="#missing">Missing data and confidence</a></li>
+        <li><a href="#for-you">For You</a></li>
+        <li><a href="#disguises">Disguise Detector</a></li>
+        <li><a href="#sources">Sources and review</a></li>
+      </ol>
+    </nav>
+
+    <div class="prose">
+      <section id="rule">
+        <h2>The rule</h2>
+        <p>AI reads labels. It never decides a score. Scores come from fixed, tested rules over sourced data, and every claim in the app links to its source.</p>
+        <p>Google’s Gemini turns a label photo into text. From there, a parser splits the ingredients, a reviewed knowledge base identifies them, and the rules below do the scoring.</p>
+      </section>
+
+      <section id="formula">
+        <h2>The score</h2>
+        <p>Every product is scored from 0 to 100 on three pillars, combined with fixed weights:</p>
+        <div class="method-grid">
+          <div><h3>Nutrition · 45%</h3><p>How the food scores on the 2023 Nutri-Score.</p></div>
+          <div><h3>Additives &amp; ingredients · 40%</h3><p>What’s in the ingredient list, judged by reviewed entries in our knowledge base.</p></div>
+          <div><h3>Processing · 15%</h3><p>How processed the food is, using the NOVA classification.</p></div>
+        </div>
+        <p>The overall score is the weighted average of the pillars, rounded to the nearest whole number. For example, pillar scores of 10, 15 and 20 give 10 × 0.45 + 15 × 0.40 + 20 × 0.15 = 13.5, which rounds to 14.</p>
+      </section>
+
+      <section id="nutrition">
+        <h2>Nutrition · 45%</h2>
+        <p>The 2023 Nutri-Score: separate algorithms for general foods; fats, oils, nuts and seeds; and drinks. Stricter sugar and salt points, sweeteners count against drinks, and only water can earn an A.</p>
+        <p>We map each grade to a band of the 0–100 scale, linear within the grade:</p>
+        <ul class="grades-list"><li><b>A</b><span>80–100</span></li><li><b>B</b><span>60–79</span></li><li><b>C</b><span>40–59</span></li><li><b>D</b><span>20–39</span></li><li><b>E</b><span>0–19</span></li></ul>
+      </section>
+
+      <section id="additives">
+        <h2>Additives &amp; ingredients · 40%</h2>
+        <p>This pillar starts at 100 and loses points:</p>
+        <ul>
+          <li><strong>Reviewed concerns.</strong> High-concern ingredients take 30 points, moderate 12, low 4. Each one after the first counts 80% of the previous, so a long list doesn’t drop below zero on its own.</li>
+          <li><strong>Flags.</strong> Synthetic dyes take 6, artificial sweeteners 6, a seed oil in the first three ingredients 6, and sugar as the first ingredient 10.</li>
+          <li><strong>The cap.</strong> Any reviewed high-concern ingredient caps the overall score at 49, whatever the other pillars say.</li>
+        </ul>
+        <p>Only ingredients a reviewer has signed off count against a product. Until then, an ingredient is shown as “still being verified” and lowers confidence instead of the score.</p>
+      </section>
+
+      <section id="processing">
+        <h2>Processing · 15%</h2>
+        <p>NOVA group from Open Food Facts when available, otherwise computed from ingredients that mark ultra-processing.</p>
+        <ul>
+          <li>NOVA 1, unprocessed or minimally processed: 100</li>
+          <li>NOVA 2, processed culinary ingredients: 80</li>
+          <li>NOVA 3, processed foods: 55</li>
+          <li>NOVA 4, ultra-processed foods: 20</li>
+        </ul>
+      </section>
+
+      <section id="bands">
+        <h2>Bands and the verdict</h2>
+        <p>Every score falls in one of five bands, always shown with its name as well as its color:</p>
+        <ul class="bands-list"><li style="--c:var(--clean)"><span class="sw"></span><b>Clean</b><span class="rng">80–100</span></li><li style="--c:var(--decent)"><span class="sw"></span><b>Decent</b><span class="rng">60–79</span></li><li style="--c:var(--mid)"><span class="sw"></span><b>Mid</b><span class="rng">40–59</span></li><li style="--c:var(--sketchy)"><span class="sw"></span><b>Sketchy</b><span class="rng">20–39</span></li><li style="--c:var(--clocked)"><span class="sw"></span><b>Clocked</b><span class="rng">0–19</span></li></ul>
+        <p>A product gets the CLOCKED verdict when it scores 0–19, or when it scores under 40 and has two or more ingredients in disguise (see the <a href="#disguises">Disguise Detector</a>).</p>
+      </section>
+
+      <section id="missing">
+        <h2>Missing data and confidence</h2>
+        <p>If a pillar has no data, the others are re-weighted and confidence drops. With neither nutrition nor ingredients, we don’t score at all.</p>
+        <p>Every score shows how confident we are:</p>
+        <ul>
+          <li><strong>High:</strong> a verified record with full ingredients and nutrition.</li>
+          <li><strong>Medium:</strong> partial data, records over two years old, or ingredients still under review.</li>
+          <li><strong>Low:</strong> read from a photo and not yet confirmed, or a whole-food estimate.</li>
+        </ul>
+      </section>
+
+      <section id="for-you">
+        <h2>For You</h2>
+        <p>Your profile never changes the base score. Allergens trigger a “Not for [name]” warning. Avoid-list items and diet conflicts lower your personal score, scaled by how strict you chose to be.</p>
+        <p>Allergen checks depend on the label data we have. Always check the physical label.</p>
+      </section>
+
+      <section id="disguises">
+        <h2>Disguise Detector</h2>
+        <p>“What they call it vs what it is.” From reviewed knowledge-base entries only, Clocked points out:</p>
+        <ul>
+          <li><strong>Other names:</strong> sugar listed as dextrose, corn syrup, rice syrup and the like.</li>
+          <li><strong>Split ingredients:</strong> two or more sugars, or two or more oils, spread through the list so that none comes first.</li>
+          <li><strong>Umbrella terms:</strong> names such as “natural flavors” or “spices” that can cover many ingredients.</li>
+          <li><strong>Restrictions elsewhere:</strong> ingredients restricted or labeled differently in other countries, with the source.</li>
+        </ul>
+        <p>A disguise is a labeling choice, usually a legal one. We point it out so you can decide for yourself.</p>
+      </section>
+
+      <section id="sources">
+        <h2>Sources and review</h2>
+        <ul>
+          <li><strong>Product data:</strong> <a href="https://world.openfoodfacts.org">Open Food Facts</a> contributors, under the Open Database License (ODbL), and <a href="https://fdc.nal.usda.gov">USDA FoodData Central</a> (public domain).</li>
+          <li><strong>Recalls:</strong> FDA food recall enforcement reports from <a href="https://open.fda.gov">openFDA</a> (public domain).</li>
+          <li><strong>Ingredient knowledge base:</strong> each entry lists what the ingredient is, why it’s used and what the evidence says, with sources. Every claim carries an evidence grade: Strong, Moderate, Limited or Contested. Entries count toward a score only after review.</li>
+        </ul>
+        <p>Clocked is for education, not medical advice. If a score looks wrong, email <a href="mailto:clockedapp.food@gmail.com">clockedapp.food@gmail.com</a> with the product’s barcode and we’ll check it.</p>
+        <p class="meta-line">Engine v1.0.0. The app’s How we score screen is generated from the same constants.</p>
+      </section>
+    </div>
+  </div>
+</article>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a class="wordmark" href="../" aria-label="Clocked, home">cl<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 7V4.5a2 2 0 0 1 2-2H7"/><path d="M13 2.5h2.5a2 2 0 0 1 2 2V7"/><path d="M17.5 13v2.5a2 2 0 0 1-2 2H13"/><path d="M7 17.5H4.5a2 2 0 0 1-2-2V13"/><circle cx="10" cy="10" r="3"/></svg>cked</a>
+      <p>Clock what’s in your food.</p>
+      <a class="foot-store" href="https://apps.apple.com/app/id6837981690">Clocked Slop on the App Store</a>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="../how-we-score/">How we score</a>
+      <a href="../support/">Support</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../terms/">Terms</a>
+    </nav>
+    <div class="foot-notes">
+      <p>Product data from <a href="https://world.openfoodfacts.org">Open Food Facts</a> contributors (ODbL) and <a href="https://fdc.nal.usda.gov">USDA FoodData Central</a>. Recall data from <a href="https://open.fda.gov">openFDA</a>.</p>
+      <p>Clocked is for education, not medical advice. Always check the physical label for allergens.</p>
+      <p>Apple and App Store are trademarks of Apple Inc. © 2026 Clocked.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

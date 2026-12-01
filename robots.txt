@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clockedappfood.github.io/sitemap.xml
